@@ -10,6 +10,7 @@ Vous voilà avec d'un côté votre PC et de l'autre un projet sur votre compte G
 Tout d'abord il vous faudra donner votre nom d'utilisateur et votre email que vous avez sur GitLab, pour cela, dans git Bash vous entrerez les commandes suivantes : 
 
 `git config --global user.name "Votre Nom d'Utilisateur"`
+
 `git config --global user.email "Votre Adresse Mail`
 
 une fois fait il va falloir créer un **repository**, qui sera le dossier clone ne votre projet personnel sur GitLab, que vous retrouverez sur votre PC : 
