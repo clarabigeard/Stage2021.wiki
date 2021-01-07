@@ -36,6 +36,10 @@ Cela permet le partage d'image avec la communauté Docker, ou avec ses clients/c
 
 Il existe une alternative plus poussée, côté serveur, la registry Docker. Comme pour Docker Hub on peut intéragire avec le registre avec les commandes **push** et **pull** de Docker, mais au niveau de la maintenance elle demande plus de connaissances et de soins. Donc utilisé dans des cadres plus professionnels, projets, réseaux isolés et autres.
 
+## Docker compose
+Docker Compose est un outil qui permet de gérer plusieurs conteneurs en une seule commande au lieu de plusieurs pour chaque conteneurs à faire (build, run).
+Dans un fichier **yaml**, appelé *docker-compose.yaml* on peut retrouver toutes les informations que l'on met normalement dans la commande **docker run* et ainsi avec la commande **docker-compose up** on pourra lancer tous les conteneurs spéciés dans le fichier.
+
 
 ## Avantages
 En terme d'avantages on peut parler :
